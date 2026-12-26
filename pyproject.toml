@@ -1,0 +1,17 @@
+﻿[project]
+name = "mx-id-check"
+version = "0.1.0"
+description = "Validate Mexican RFC and CURP identifiers, no dependencies"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+mxid = "mxid.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["mxid"]
